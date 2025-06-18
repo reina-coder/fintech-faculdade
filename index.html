@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Aid - Sua Liberdade Financeira</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/CSS/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <span class="logo-text">Financial Aid</span>
+                </div>
+                
+                <nav class="nav-desktop">
+                    <a href="#home">Início</a>
+                    <a href="#services">Serviços</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#contact">Contato</a>
+                </nav>
+                
+                <div class="cta-desktop">
+                    <button class="btn-primary">Consulta Gratuita</button>
+                </div>
+                
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars" id="menu-icon"></i>
+                </button>
+            </div>
+            
+            <div class="mobile-menu" id="mobile-menu">
+                <a href="#home">Início</a>
+                <a href="#services">Serviços</a>
+                <a href="#about">Sobre</a>
+                <a href="#contact">Contato</a>
+                <button class="btn-primary mobile-cta">Consulta Gratuita</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Sua <span class="highlight">Liberdade Financeira</span> Começa Aqui</h1>
+                        <p>Oferecemos consultoria especializada para ajudar você a organizar suas finanças, quitar dívidas e construir um futuro financeiro sólido e próspero.</p>
+                        
+                        <div class="hero-buttons">
+                            <button class="btn-primary">
+                                Começar Agora
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                            <button class="btn-secondary">Saiba Mais</button>
+                        </div>
+                        
+                        <div class="stats">
+                            <div class="stat">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Clientes Atendidos</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">95%</div>
+                                <div class="stat-label">Taxa de Sucesso</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">R$ 2M+</div>
+                                <div class="stat-label">Dívidas Negociadas</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-visual">
+                        <div class="features-card">
+                            <div class="feature">
+                                <i class="fas fa-shield-alt"></i>
+                                <h3>Segurança</h3>
+                                <p>Dados 100% protegidos</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-chart-line"></i>
+                                <h3>Crescimento</h3>
+                                <p>Resultados garantidos</p>
+                            </div>
+                            <div class="feature feature-full">
+                                <i class="fas fa-users"></i>
+                                <h3>Suporte Especializado</h3>
+                                <p>Equipe dedicada ao seu sucesso</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Nossos Serviços</h2>
+                    <p>Oferecemos soluções completas para transformar sua relação com o dinheiro e construir um futuro financeiro próspero.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon blue">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Planejamento Financeiro</h3>
+                        <p>Criamos um plano personalizado para organizar suas finanças e alcançar seus objetivos.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon red">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Negociação de Dívidas</h3>
+                        <p>Negociamos suas dívidas com condições especiais e descontos exclusivos.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon green">
+                            <i class="fas fa-piggy-bank"></i>
+                        </div>
+                        <h3>Educação Financeira</h3>
+                        <p>Ensinamos você a gerenciar seu dinheiro e fazer investimentos inteligentes.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon purple">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>Análise de Crédito</h3>
+                        <p>Analisamos seu perfil e ajudamos a melhorar seu score no mercado.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon orange">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Consultoria Familiar</h3>
+                        <p>Orientamos toda a família para uma vida financeira mais equilibrada.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon indigo">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Suporte 24/7</h3>
+                        <p>Estamos sempre disponíveis para esclarecer suas dúvidas e dar suporte.</p>
+                    </div>
+                </div>
+                
+                <div class="cta-section">
+                    <div class="cta-card">
+                        <h3>Pronto para Transformar sua Vida Financeira?</h3>
+                        <p>Agende uma consulta gratuita e descubra como podemos ajudar você a alcançar a liberdade financeira que sempre sonhou.</p>
+                        <button class="btn-cta">Agendar Consulta Gratuita</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <span class="logo-text">Financial Aid</span>
+                    </div>
+                    <p>Transformando vidas através da educação financeira e consultoria especializada. Sua jornada para a liberdade financeira começa aqui.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Serviços</h3>
+                    <ul>
+                        <li><a href="#">Planejamento Financeiro</a></li>
+                        <li><a href="#">Negociação de Dívidas</a></li>
+                        <li><a href="#">Educação Financeira</a></li>
+                        <li><a href="#">Análise de Crédito</a></li>
+                        <li><a href="#">Consultoria Familiar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Empresa</h3>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Nossa Equipe</a></li>
+                        <li><a href="#">Depoimentos</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>(11) 9999-9999</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>contato@financialaid.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Av. Paulista, 1000<br>São Paulo, SP - 01310-100</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 Financial Aid. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
